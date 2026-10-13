@@ -54,3 +54,7 @@ A target is reachable when it touches:
 - [Transfer Rules](Transfer-Rules) — the asymmetry, and the routing order.
 - [Compatibility](Compatibility) — dependencies and the sibling mods.
 - [Credits and License](Credits-and-License).
+
+---
+
+Storage Bridge (Sophisticated Storage) is by Stalking Dragons, released under All Rights Reserved. Not affiliated with or endorsed by Sophisticated Storage, Sophisticated Core, Apothic-Enchanting or Apotheosis.
