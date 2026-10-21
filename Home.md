@@ -9,7 +9,7 @@ Issues: <https://github.com/codex-skd/storage-bridge-sophisticated-storage/issue
 
 | Minecraft | Loader | Version |
 | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.249+ | 0.0.0-beta.1 |
+| 1.21.1 | NeoForge 21.1.259+ | 0.0.0-beta.3 |
 
 Java 21.
 
